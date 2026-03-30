@@ -1,6 +1,6 @@
 syntax = "proto3";
 package packets;
-option go_package = "pkg/packets";
+option go_package = "github.com/luntim/akta-kurvan/server/pkg/packets";
 
 // Define your messages
 message ChatMessage { string msg = 1; }
