@@ -3,4 +3,5 @@
 [ext_resource type="Script" uid="uid://bg5w4sxi3lqvb" path="res://main.gd" id="1_ig7tw"]
 
 [node name="Main" type="Node2D" unique_id=1884466464]
+visible = false
 script = ExtResource("1_ig7tw")

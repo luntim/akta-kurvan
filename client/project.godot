@@ -15,6 +15,10 @@ run/main_scene="uid://c8gs4ledvyyor"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+WS="*uid://dkpfr1scqhfuj"
+
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/protobuf/plugin.cfg")
